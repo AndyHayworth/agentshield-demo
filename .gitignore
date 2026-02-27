@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+dashboard/node_modules/
+
+# Environment variables — never commit secrets
+.env
+
+# Build output
+dashboard/dist/
+dashboard/.vite/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+*.swp
